@@ -1,0 +1,35 @@
+PASS: W25Q80 ID, bounds, status, cross-page program, erase, rejection and timeouts
+PASS: watchdog health gating, startup, missed heartbeat and tick wrap
+PASS: ring chronology, threshold, trigger and hysteresis
+PASS: pre/post capture, gap, and storage buffer ownership
+PASS: CRC32 vector, fragmented frame, bad length/CRC and inter-byte timeout
+PASS: NOR recovery, partial header/payload/commit/erase, CRC/length, rollover and quarantine
+PASS: Flash diagnostics disabled by default, dirty sector refused, one-shot blank test
+PASS: MPU6500 register setup/axes, OLED segment, ADC conversion/timeout
+test_filter_reset_and_no_synthetic_temperature (test_measurements.MeasurementsTests.test_filter_reset_and_no_synthetic_temperature) ... ok
+test_gyro_bias_tilt_and_user_states (test_measurements.MeasurementsTests.test_gyro_bias_tilt_and_user_states) ... ok
+test_light_inverted_and_local_configuration (test_measurements.MeasurementsTests.test_light_inverted_and_local_configuration) ... ok
+test_ntc_beta_and_both_topologies (test_measurements.MeasurementsTests.test_ntc_beta_and_both_topologies) ... ok
+test_event_features_and_validation (test_studio.StudioModelTests.test_event_features_and_validation) ... ok
+test_rolling_and_frozen_windows (test_studio.StudioModelTests.test_rolling_and_frozen_windows) ... ok
+test_telemetry_fields_and_units (test_studio.StudioModelTests.test_telemetry_fields_and_units) ... ok
+test_tick_wrap_reset_adc_and_gaps (test_studio.StudioModelTests.test_tick_wrap_reset_adc_and_gaps) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 0.019s
+
+OK
+PASS: Python sources compile
+Usage: edm COM3 status|stats|debug|health|snapshot|list|service|read SEQUENCE|export SEQUENCE
+
+ZIP integrity passed; 9546457 bytes
+SHA256 2a4ea625c87b63aa9eb18f1998918c64109282874fa9e99d5541d67f2898b4fe
+PE: Windows x64 GUI subsystem. Required runtime notices present.
+Packaged C++ CLI started with system-only PATH.
+COM3 read-only snapshot exit=1 Cannot open COM3
+Packaged offline CSV read passed: 22.csv
+Packaged offline CSV read passed: 23-befor.csv
+Packaged offline CSV read passed: 23-after.csv
+Packaged GUI started directly and closed normally from an unrelated working directory.
+Packaged BAT located the executable and opened the GUI.
+PASS: source path smoke test saved calibration under a temporary LOCALAPPDATA and exported CSV to a user-selected Unicode path.

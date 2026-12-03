@@ -1,0 +1,67 @@
+      -------------------------------------------------------------------
+                       STM32CubeProgrammer v2.24.0                  
+      -------------------------------------------------------------------
+
+ST-LINK SN  : [redacted]
+ST-LINK FW  : V2J37S7
+Board       : --
+Voltage     : 3.23V
+SWD freq    : 950 KHz
+Connect mode: Hot Plug
+Reset mode  : Software reset
+Device ID   : 0x410
+Revision ID : Rev A
+Device name : STM32F101/F102/F103 Medium-density
+NVM size    : 64 KBytes
+Device type : MCU
+Device CPU  : Cortex-M3
+BL Version  : --
+
+Core halted
+Write 32-bit data
+w @0x20000058:  0x57445431
+
+
+Downloading...
+�������������������������������������������������� 0%
+�������������������������������������������������� 100%
+32-bit data download complete
+Core run
+PASS IWDG after 11.902 s host observation; stale IMU state seen, all three tasks healthy
+samples=68 temp_raw=1864 light_raw=1665 pot=1007 threshold=3590 alarm=0 flash_ready=1 write_enabled=0 selftest=255 valid=16 invalid=0 unknown=0 slots=16 event_samples=200 jedec=ef 40 14
+sample_errors=1
+overruns=0
+dropped=0
+saved=0
+storage_errors=0
+uart_errors=0
+frame_errors=0
+heap_min_bytes=1800
+sensor_stack_words=436
+storage_stack_words=372
+ui_stack_words=294
+i2c_wait_ms=5
+oled_errors=1
+oled_hold_ms=2
+sample_min_ms=19
+sample_max_ms=21
+write_denied=0
+storage_unavailable=0
+storage_io_errors=0
+last_storage_result=0
+reset_flags=0x24000000
+iwdg_reset=1
+healthy=7
+sample_ready=1
+sample_source=sensor sample_time_ms=1482 ax=13765 ay=6730 az=-6401 gx=-84 gy=-20 gz=-14
+adc_errors=0
+i2c_errors=0
+i2c_recoveries=1
+rx_overflows=0
+sample_age_ms=15
+storage_queue_drops=0
+storage_verify_errors=0
+stream_enabled=0 stream_device_drops=0 sample_period_ms=20 flash_capacity_bytes=1048576 accel_lsb_per_g=16384 gyro_lsb_per_dps=131
+stream_received=0 stream_missing=0 host_parse_errors=0 receive_hz=0 device_sample_hz=0
+uptime_ms=1513 sensor_state=1 record_activity=0 record_result=0 record_error=0 adc_valid=7 sample_gaps=1 max_sample_gap_ms=40 record_enabled=0 mode_streaming=0
+PASS event 21 CRC and CSV unchanged after IWDG reset

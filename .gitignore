@@ -1,0 +1,43 @@
+# Keil build products and local debugger settings
+/MDK-ARM/EmbeddedDeviceMonitor/
+/MDK-ARM/*.uvguix*
+/MDK-ARM/*.uvoptx
+/MDK-ARM/*.lst
+/MDK-ARM/*.log
+
+# Host builds and Python caches
+/host/*.exe
+/host/*.o
+/tests/*.exe
+__pycache__/
+*.py[cod]
+.venv/
+
+# Local configuration and editor state
+.env
+.env.*
+*.swp
+.vscode/
+Thumbs.db
+.DS_Store
+
+# Test runs are local unless an evidence file is explicitly selected.
+/docs/logs/*
+!/docs/logs/build/
+!/docs/logs/test/
+!/docs/logs/serial/
+/docs/logs/build/*
+!/docs/logs/build/preview-armcc.log
+/docs/logs/test/*
+!/docs/logs/test/preview-host.log
+/docs/logs/serial/*
+!/docs/logs/serial/22.csv
+!/docs/logs/serial/23-befor.csv
+!/docs/logs/serial/23-after.csv
+!/docs/logs/serial/usable-offline-19.csv
+!/docs/logs/serial/usable-recovery-concurrent-21.csv
+!/docs/logs/serial/usable-recovery-final-stability.log
+!/docs/logs/serial/watchdog-excerpt.log
+
+# Windows release packages and PyInstaller work files
+/dist/
